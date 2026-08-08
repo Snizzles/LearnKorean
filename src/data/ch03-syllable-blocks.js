@@ -84,10 +84,10 @@ export default {
         },
         {
           id: 'q-ch03-s03-03',
-          type: 'fill-in-the-blank',
+          type: 'multiple-choice',
           prompt: 'What is the romanization of 나?',
+          options: ['na', 'ma', 'ra', 'da'],
           answer: 'na',
-          hint: 'ㄴ = n, ㅏ = a',
           explanation: '나 = ㄴ (n) + ㅏ (a) = na.',
         },
       ],
@@ -149,10 +149,10 @@ export default {
         },
         {
           id: 'q-ch03-end-02',
-          type: 'fill-in-the-blank',
+          type: 'multiple-choice',
           prompt: 'The Korean word for "rice/meal" is 밥. What is its romanization?',
+          options: ['bap', 'bab', 'pap', 'map'],
           answer: 'bap',
-          hint: 'ㅂ=b, ㅏ=a, ㅂ at the end = p sound',
           explanation: '밥 = ㅂ(b) + ㅏ(a) + ㅂ(p) = bap. ㅂ at the end sounds like p.',
         },
         {

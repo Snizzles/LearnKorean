@@ -71,10 +71,10 @@ export default {
         },
         {
           id: 'q-ch10-s03-02',
-          type: 'fill-in-the-blank',
-          prompt: 'Fill in the question word: "___에 있어요?" (Where is [it]?)',
+          type: 'multiple-choice',
+          prompt: '"___에 있어요?" (Where is [it]?) — which question word fills the blank?',
+          options: ['어디', '언제', '누구', '왜'],
           answer: '어디',
-          hint: 'Think "where-dy".',
           explanation: '어디 = where. 어디에 있어요? = Where is it?',
         },
         {
@@ -166,10 +166,10 @@ export default {
       quizItems: [
         {
           id: 'q-ch10-end-01',
-          type: 'fill-in-the-blank',
+          type: 'multiple-choice',
           prompt: 'How do you say "where" in Korean?',
+          options: ['어디', '언제', '누구', '왜'],
           answer: '어디',
-          hint: 'Eo-di — think "where-dy".',
           explanation: '어디 = where. 어디에 있어요? = Where is it?',
         },
         {
@@ -198,11 +198,11 @@ export default {
         },
         {
           id: 'q-ch10-end-05',
-          type: 'fill-in-the-blank',
+          type: 'multiple-choice',
           prompt: 'How do you say "tomorrow" in Korean?',
+          options: ['내일', '오늘', '어제', '모레'],
           answer: '내일',
-          hint: 'Nae-il.',
-          explanation: '내일 = tomorrow. 오늘 = today, 어제 = yesterday, 내일 = tomorrow.',
+          explanation: '내일 = tomorrow. 오늘 = today, 어제 = yesterday, 모레 = the day after tomorrow.',
         },
         {
           id: 'q-ch10-end-06',

@@ -79,10 +79,10 @@ export default {
         },
         {
           id: 'q-ch05-s03-03',
-          type: 'fill-in-the-blank',
-          prompt: 'Complete: 저___ 학생이에요. (I am a student.) — use 는 or 은?',
+          type: 'multiple-choice',
+          prompt: '저___ 학생이에요. (I am a student.) — which topic marker fills the blank?',
+          options: ['저는', '저은', '저가', '저를'],
           answer: '저는',
-          hint: '저 ends in a vowel (ㅓ), so use 는.',
           explanation: '저는 — 저 ends in a vowel, so the topic marker is 는 (not 은). 저는 = "as for me..."',
         },
       ],
@@ -142,10 +142,10 @@ export default {
         },
         {
           id: 'q-ch05-end-03',
-          type: 'fill-in-the-blank',
-          prompt: 'Rearrange these to Korean SOV order: "book / she / reads" → write the Korean word for this structure (just describe the order with English words)',
+          type: 'multiple-choice',
+          prompt: 'Korean is SOV. Rearrange "book / she / reads" into Korean word order:',
+          options: ['she book reads', 'book she reads', 'reads she book', 'she reads book'],
           answer: 'she book reads',
-          hint: 'The verb always goes last in Korean.',
           explanation: 'Korean SOV: subject first, object second, verb last. "She book reads" → 그녀는 책을 읽어요.',
         },
         {

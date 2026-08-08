@@ -1,0 +1,143 @@
+export default {
+  id: 'ch06',
+  sections: [
+    {
+      id: 'ch06-s01',
+      type: 'lesson',
+      title: 'Essential Greetings',
+      content: [
+        {
+          type: 'prose',
+          text: 'Korean greetings depend on the situation and the relative status of the people speaking. For now, learn the polite (존댓말) forms — these are safe to use with anyone you\'ve just met.',
+        },
+        {
+          type: 'table',
+          headers: ['Korean', 'Romanization', 'Meaning', 'When to use'],
+          rows: [
+            ['안녕하세요', 'an-nyeong-ha-se-yo', 'Hello / Good day', 'General greeting, any time of day'],
+            ['안녕히 가세요', 'an-nyeong-hi ga-se-yo', 'Goodbye (to someone leaving)', 'Said by the one staying behind'],
+            ['안녕히 계세요', 'an-nyeong-hi gye-se-yo', 'Goodbye (to someone staying)', 'Said by the one leaving'],
+            ['감사합니다', 'gam-sa-ham-ni-da', 'Thank you (formal)', 'Any polite situation'],
+            ['고마워요', 'go-ma-wo-yo', 'Thank you (casual polite)', 'With friends or acquaintances'],
+            ['죄송합니다', 'joe-song-ham-ni-da', 'I\'m sorry (formal)', 'Apologizing sincerely'],
+            ['괜찮아요', 'gwaen-cha-na-yo', 'It\'s okay / Are you okay?', 'Reassuring or asking if someone is fine'],
+            ['네', 'ne', 'Yes', 'Agreement'],
+            ['아니요', 'a-ni-yo', 'No', 'Disagreement'],
+          ],
+        },
+        {
+          type: 'prose',
+          text: 'The two goodbye forms confuse learners forever. Trick: 가세요 contains 가다 (to go) — say this to someone who is going. 계세요 contains 계시다 (to stay/be) — say this to the person remaining.',
+        },
+      ],
+    },
+    {
+      id: 'ch06-s02',
+      type: 'lesson',
+      title: 'Introductions — Saying Your Name',
+      content: [
+        {
+          type: 'prose',
+          text: 'Two patterns for introducing yourself. Learn both and choose based on formality.',
+        },
+        {
+          type: 'table',
+          headers: ['Pattern', 'Korean', 'Meaning'],
+          rows: [
+            ['Formal', '저는 [name]입니다.', 'I am [name]. (입니다 = very formal 이다)'],
+            ['Polite', '저는 [name]이에요. / [name]예요.', 'I am [name]. (이에요/예요 = everyday polite)'],
+            ['Asking a name (formal)', '성함이 어떻게 되세요?', 'What is your name? (very polite)'],
+            ['Asking a name (polite)', '이름이 뭐예요?', 'What is your name? (everyday polite)'],
+            ['Nice to meet you', '만나서 반갑습니다.', 'Pleased to meet you. (formal)'],
+            ['Nice to meet you (casual)', '반가워요.', 'Nice to meet you. (polite-casual)'],
+          ],
+        },
+        {
+          type: 'example',
+          korean: '안녕하세요! 저는 민수예요. 만나서 반갑습니다.',
+          romanization: 'An-nyeong-ha-se-yo! Jeo-neun Min-su-ye-yo. Man-na-seo ban-gap-seum-ni-da.',
+          english: 'Hello! I am Minsu. Pleased to meet you.',
+        },
+      ],
+    },
+    {
+      id: 'ch06-s03',
+      type: 'quiz',
+      label: 'Quick Check — Greetings',
+      quizItems: [
+        {
+          id: 'q-ch06-s03-01',
+          type: 'multiple-choice',
+          prompt: 'You are leaving a shop. The shopkeeper stays. What do you say?',
+          options: ['안녕히 가세요', '안녕히 계세요', '감사합니다', '죄송합니다'],
+          answer: '안녕히 계세요',
+          explanation: '안녕히 계세요 = goodbye to someone STAYING. You\'re the one leaving, so you say this. (계세요 from 계시다 = to stay/be).',
+        },
+        {
+          id: 'q-ch06-s03-02',
+          type: 'multiple-choice',
+          prompt: 'To ask someone\'s name in an everyday polite way, you say:',
+          options: ['이름이 뭐예요?', '성함이 어떻게 되세요?', '이름이 있어요?', '당신은 누구예요?'],
+          answer: '이름이 뭐예요?',
+          explanation: '이름이 뭐예요? = What is (your) name? Polite but not overly formal. 성함이 어떻게 되세요? is very formal — use it with elders or in business settings.',
+        },
+        {
+          id: 'q-ch06-s03-03',
+          type: 'fill-in-the-blank',
+          prompt: 'Complete the introduction: 저는 Sarah___. (I am Sarah — Sarah ends in a vowel sound)',
+          answer: '저는 Sarah예요.',
+          hint: 'After a vowel, 이다 becomes 예요 in polite speech.',
+          explanation: 'Sarah ends in a vowel → use 예요. If it ended in a consonant (like 민준) → use 이에요.',
+        },
+      ],
+    },
+    {
+      id: 'ch06-end',
+      type: 'quiz',
+      label: 'Chapter 6 Quiz — Greetings & Introductions',
+      isChapterEnd: true,
+      quizItems: [
+        {
+          id: 'q-ch06-end-01',
+          type: 'multiple-choice',
+          prompt: 'What does 안녕하세요 literally connect to?',
+          options: ['Good morning', 'Peace/wellness + are you?', 'Long time no see', 'Welcome'],
+          answer: 'Peace/wellness + are you?',
+          explanation: '안녕 means "peace" or "wellness." 하세요 is a polite verb form. Together: "Are you at peace?" = Hello.',
+        },
+        {
+          id: 'q-ch06-end-02',
+          type: 'fill-in-the-blank',
+          prompt: 'How do you say "thank you" formally (the longer, more formal version)?',
+          answer: '감사합니다',
+          hint: 'Gam-sa-ham-ni-da.',
+          explanation: '감사합니다 = formal thank you. 고마워요 is the casual polite version.',
+        },
+        {
+          id: 'q-ch06-end-03',
+          type: 'multiple-choice',
+          prompt: '"만나서 반갑습니다" means:',
+          options: ['See you later', 'Pleased to meet you', 'How are you?', 'I am sorry'],
+          answer: 'Pleased to meet you',
+          explanation: '만나서 = having met, 반갑습니다 = I am glad/happy. Together: "Having met you, I am happy." = Pleased to meet you.',
+        },
+        {
+          id: 'q-ch06-end-04',
+          type: 'multiple-choice',
+          prompt: 'A friend is leaving your house. You stay. What do you say?',
+          options: ['안녕히 계세요', '안녕히 가세요', '괜찮아요', '감사합니다'],
+          answer: '안녕히 가세요',
+          explanation: '안녕히 가세요 = goodbye to someone GOING. 가세요 from 가다 (to go). Your friend is going → say this.',
+        },
+        {
+          id: 'q-ch06-end-05',
+          type: 'fill-in-the-blank',
+          prompt: 'How do you say "It\'s okay" or "Are you okay?" in polite Korean?',
+          answer: '괜찮아요',
+          hint: 'Gwaen-cha-na-yo.',
+          explanation: '괜찮아요 — useful in two directions: reassuring someone it\'s fine, or checking if someone is okay.',
+        },
+      ],
+    },
+  ],
+}

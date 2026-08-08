@@ -1,0 +1,197 @@
+export default {
+  id: 'ch08',
+  sections: [
+    {
+      id: 'ch08-s01',
+      type: 'lesson',
+      title: 'Core Vocabulary — People & Family',
+      content: [
+        {
+          type: 'table',
+          headers: ['Korean', 'Romanization', 'Meaning'],
+          rows: [
+            ['사람', 'sa-ram', 'person'],
+            ['남자', 'nam-ja', 'man'],
+            ['여자', 'yeo-ja', 'woman'],
+            ['아이 / 아기', 'a-i / a-gi', 'child / baby'],
+            ['친구', 'chin-gu', 'friend'],
+            ['선생님', 'seon-saeng-nim', 'teacher'],
+            ['학생', 'hak-saeng', 'student'],
+            ['어머니 / 엄마', 'eo-meo-ni / eom-ma', 'mother (formal) / mom'],
+            ['아버지 / 아빠', 'a-beo-ji / a-ppa', 'father (formal) / dad'],
+            ['형/오빠', 'hyeong / o-ppa', 'older brother (male speaker / female speaker)'],
+            ['누나/언니', 'nu-na / eon-ni', 'older sister (male speaker / female speaker)'],
+          ],
+        },
+      ],
+    },
+    {
+      id: 'ch08-s02',
+      type: 'lesson',
+      title: 'Core Vocabulary — Places & Things',
+      content: [
+        {
+          type: 'table',
+          headers: ['Korean', 'Romanization', 'Meaning'],
+          rows: [
+            ['집', 'jip', 'house/home'],
+            ['학교', 'hak-gyo', 'school'],
+            ['병원', 'byeong-won', 'hospital'],
+            ['식당', 'sik-dang', 'restaurant'],
+            ['카페', 'ka-pe', 'cafe'],
+            ['편의점', 'pyeon-ui-jeom', 'convenience store'],
+            ['화장실', 'hwa-jang-sil', 'bathroom / toilet'],
+            ['지하철', 'ji-ha-cheol', 'subway'],
+            ['버스', 'beo-seu', 'bus'],
+            ['물', 'mul', 'water'],
+            ['밥', 'bap', 'rice / meal'],
+            ['책', 'chaek', 'book'],
+            ['핸드폰', 'haen-deu-pon', 'mobile phone'],
+          ],
+        },
+        {
+          type: 'example',
+          korean: '화장실이 어디에 있어요?',
+          romanization: 'hwa-jang-sil-i eo-di-e it-seo-yo?',
+          english: 'Where is the bathroom?',
+        },
+      ],
+    },
+    {
+      id: 'ch08-s03',
+      type: 'lesson',
+      title: 'Location Particles — 에 and 에서',
+      content: [
+        {
+          type: 'prose',
+          text: '에 and 에서 both translate as "at" or "in" in English, but they have distinct jobs in Korean.',
+        },
+        {
+          type: 'table',
+          headers: ['Particle', 'Use', 'Example'],
+          rows: [
+            ['에', 'Static location (to be somewhere) or destination (going to)', '학교에 있어요. (I am at school.) / 학교에 가요. (I go to school.)'],
+            ['에서', 'Location of an action (doing something at a place)', '학교에서 공부해요. (I study at school.)'],
+          ],
+        },
+        {
+          type: 'prose',
+          text: 'Trick: 있다/있어요 and motion verbs (가다/오다) use 에. Action verbs (먹다, 공부하다, 일하다) use 에서.',
+        },
+        {
+          type: 'example',
+          korean: '카페에서 커피를 마셔요.',
+          romanization: 'ka-pe-e-seo keo-pi-reul ma-shyeo-yo.',
+          english: 'I drink coffee at the cafe. (에서 because drinking = action)',
+        },
+      ],
+    },
+    {
+      id: 'ch08-s04',
+      type: 'quiz',
+      label: 'Quick Check — Location',
+      quizItems: [
+        {
+          id: 'q-ch08-s04-01',
+          type: 'multiple-choice',
+          prompt: '"I work at the school." Which particle goes after 학교?',
+          options: ['학교에', '학교에서', '학교의', '학교를'],
+          answer: '학교에서',
+          explanation: 'Working is an action → 에서. 학교에서 일해요. (에서 = location of action)',
+        },
+        {
+          id: 'q-ch08-s04-02',
+          type: 'multiple-choice',
+          prompt: '"I am going to the hospital." Which particle goes after 병원?',
+          options: ['병원에서', '병원에', '병원이', '병원을'],
+          answer: '병원에',
+          explanation: 'Going somewhere = destination → 에. 병원에 가요. (에 for destinations and static locations)',
+        },
+        {
+          id: 'q-ch08-s04-03',
+          type: 'fill-in-the-blank',
+          prompt: 'Fill in: 집___ 있어요. (I am at home.) — 에 or 에서?',
+          answer: '집에',
+          hint: 'Being somewhere (있다) uses 에.',
+          explanation: '집에 있어요 = I am at home. 있다 (to be/exist) takes 에, not 에서.',
+        },
+      ],
+    },
+    {
+      id: 'ch08-s05',
+      type: 'lesson',
+      title: 'Direction Particle — 으로 / 로',
+      content: [
+        {
+          type: 'prose',
+          text: '으로/로 means "toward" or "by means of." It marks direction or the tool/method used.',
+        },
+        {
+          type: 'table',
+          headers: ['Use', 'Pattern', 'Example'],
+          rows: [
+            ['Direction', 'place + 으로/로 + motion verb', '왼쪽으로 가세요. (Go to the left.)'],
+            ['Means / tool', 'tool + 으로/로 + action', '버스로 가요. (I go by bus.)'],
+          ],
+        },
+        {
+          type: 'prose',
+          text: 'Form: use 으로 after a consonant (except ㄹ); use 로 after a vowel or ㄹ. "지하철로 가요" = I go by subway. "왼쪽으로" = toward the left.',
+        },
+      ],
+    },
+    {
+      id: 'ch08-end',
+      type: 'quiz',
+      label: 'Chapter 8 Quiz — Nouns & Location',
+      isChapterEnd: true,
+      quizItems: [
+        {
+          id: 'q-ch08-end-01',
+          type: 'multiple-choice',
+          prompt: 'What does 식당에서 먹어요 mean?',
+          options: [
+            'I go to the restaurant',
+            'I eat at the restaurant',
+            'The restaurant is here',
+            'I am in the restaurant',
+          ],
+          answer: 'I eat at the restaurant',
+          explanation: '식당에서 = at the restaurant (에서 = action location). 먹어요 = eat. Together: "I eat at the restaurant."',
+        },
+        {
+          id: 'q-ch08-end-02',
+          type: 'fill-in-the-blank',
+          prompt: 'How do you say "bathroom" in Korean?',
+          answer: '화장실',
+          hint: 'Hwa-jang-sil.',
+          explanation: '화장실 — the single most useful word when traveling. Memorize it!',
+        },
+        {
+          id: 'q-ch08-end-03',
+          type: 'multiple-choice',
+          prompt: '"버스로 가요" means:',
+          options: ['I go on a bus (as a bus driver)', 'I go by bus', 'The bus goes', 'I am at the bus stop'],
+          answer: 'I go by bus',
+          explanation: '로 = by means of. 버스로 = by bus. 가요 = go. "I go by bus."',
+        },
+        {
+          id: 'q-ch08-end-04',
+          type: 'multiple-choice',
+          prompt: 'In Korean, "older sister" is said differently depending on the speaker\'s gender. If you are female, you call your older sister:',
+          options: ['누나', '언니', '오빠', '형'],
+          answer: '언니',
+          explanation: 'Female speakers call their older sister 언니. Male speakers call their older sister 누나. The speaker\'s gender determines the word, not the sibling\'s.',
+        },
+        {
+          id: 'q-ch08-end-05',
+          type: 'fill-in-the-blank',
+          prompt: 'How do you ask "Where is the bathroom?" in Korean?',
+          answer: '화장실이 어디에 있어요?',
+          hint: 'hwa-jang-sil + subject marker + where + 에 + 있어요',
+          explanation: '화장실이 어디에 있어요? — literal: "Bathroom-subject-marker where-at exists?"',
+        },
+      ],
+    },
+  ],
+}

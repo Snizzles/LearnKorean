@@ -1,0 +1,187 @@
+export default {
+  id: 'ch04',
+  sections: [
+    {
+      id: 'ch04-s01',
+      type: 'lesson',
+      title: 'Two Number Systems',
+      content: [
+        {
+          type: 'prose',
+          text: 'Korean has TWO complete number systems and you need both. This sounds daunting, but the rule for when to use each is simple enough that you\'ll get it by the end of this chapter.',
+        },
+        {
+          type: 'table',
+          headers: ['System', 'Origin', 'Used for'],
+          rows: [
+            ['Native Korean (순우리말)', 'Pure Korean', 'Counting things, age, hours of the day'],
+            ['Sino-Korean (한자어)', 'From Chinese', 'Minutes/seconds, money, dates, phone numbers, floors'],
+          ],
+        },
+        {
+          type: 'prose',
+          text: 'Quick cheat: if you\'re counting physical objects in your hand or saying how old someone is → Native Korean. If you\'re dealing with money, time (minutes), or dates → Sino-Korean.',
+        },
+      ],
+    },
+    {
+      id: 'ch04-s02',
+      type: 'lesson',
+      title: 'Sino-Korean Numbers (일, 이, 삼...)',
+      content: [
+        {
+          type: 'prose',
+          text: 'Learn these first — they\'re more regular and used in situations you\'ll encounter early (prices, phone numbers, dates).',
+        },
+        {
+          type: 'table',
+          headers: ['Number', 'Korean', 'Pronunciation', 'Memory hook'],
+          rows: [
+            ['0', '영 / 공', 'yeong / gong', '영 = zero for math; 공 = zero for phone numbers (공 sounds like "gong")'],
+            ['1', '일', 'il', 'IL-legal to forget: one'],
+            ['2', '이', 'i', '"E" sounds like 2 in some languages'],
+            ['3', '삼', 'sam', 'SAM counts to 3'],
+            ['4', '사', 'sa', 'SA-y four'],
+            ['5', '오', 'o', 'O looks like a 0 but it means 5 here'],
+            ['6', '육', 'yuk', 'YUK, 6 is disgusting'],
+            ['7', '칠', 'chil', 'CHILL — 7 is lucky and relaxed'],
+            ['8', '팔', 'pal', 'PAL — 8 is your friend'],
+            ['9', '구', 'gu', 'GOO-gle has 9 letters? Close enough: 구!'],
+            ['10', '십', 'sip', 'SIP ten drinks'],
+          ],
+        },
+        {
+          type: 'prose',
+          text: 'For numbers 11–99: just combine. 11 = 십일 (10+1), 25 = 이십오 (2×10+5), 99 = 구십구 (9×10+9). No "and" or special words needed.',
+        },
+        {
+          type: 'example',
+          korean: '전화번호가 010-삼사오육-칠팔구공이에요.',
+          romanization: 'jeon-hwa-beon-ho-ga 010-sam-sa-o-yuk-chil-pal-gu-gong-i-e-yo.',
+          english: 'My phone number is 010-3456-7890. (Phone numbers use Sino-Korean)',
+        },
+      ],
+    },
+    {
+      id: 'ch04-s03',
+      type: 'quiz',
+      label: 'Quick Check — Sino-Korean Numbers',
+      quizItems: [
+        {
+          id: 'q-ch04-s03-01',
+          type: 'multiple-choice',
+          prompt: 'How do you say "7" in Sino-Korean?',
+          options: ['팔', '칠', '구', '육'],
+          answer: '칠',
+          explanation: '칠 (chil) = 7. Remember: CHILL — 7 is lucky and relaxed.',
+        },
+        {
+          id: 'q-ch04-s03-02',
+          type: 'multiple-choice',
+          prompt: 'How do you say 25 in Sino-Korean?',
+          options: ['오이십', '이십오', '삼십오', '이오'],
+          answer: '이십오',
+          explanation: '이십오 = 이(2) + 십(10) + 오(5) = 2×10+5 = 25. Always say the bigger unit first.',
+        },
+        {
+          id: 'q-ch04-s03-03',
+          type: 'fill-in-the-blank',
+          prompt: 'Write "10" in Sino-Korean:',
+          answer: '십',
+          hint: 'It sounds like "sip".',
+          explanation: '십 (sip) = 10.',
+        },
+      ],
+    },
+    {
+      id: 'ch04-s04',
+      type: 'lesson',
+      title: 'Native Korean Numbers (하나, 둘, 셋...)',
+      content: [
+        {
+          type: 'prose',
+          text: 'Native Korean numbers 1–10. These are irregular and must be memorized separately. The good news: you only really need 1–99, and above 99 Sino-Korean takes over anyway.',
+        },
+        {
+          type: 'table',
+          headers: ['Number', 'Korean', 'Pronunciation', 'Memory hook'],
+          rows: [
+            ['1', '하나', 'ha-na', 'HA-NA — one banana (ha-NA-na)'],
+            ['2', '둘', 'dul', 'DUEL — two people fight in a duel'],
+            ['3', '셋', 'set', 'SET the table for 3'],
+            ['4', '넷', 'net', 'NET — 4 corners in a net'],
+            ['5', '다섯', 'da-seot', 'DA-SHOT — five shots in basketball'],
+            ['6', '여섯', 'yeo-seot', 'YEO-SHOT — six of something'],
+            ['7', '일곱', 'il-gop', 'ILL-GOB — 7 goblins are ill'],
+            ['8', '여덟', 'yeo-deol', 'YEO-DULL — 8 makes you yawn'],
+            ['9', '아홉', 'a-hop', 'A-HOP — hop 9 times'],
+            ['10', '열', 'yeol', 'YELL — yell 10 times'],
+          ],
+        },
+        {
+          type: 'prose',
+          text: 'Important: 하나, 둘, 셋, 넷 change form before a counter word. 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. (Example: 한 명 = one person, not 하나 명.)',
+        },
+        {
+          type: 'example',
+          korean: '사과 세 개 주세요.',
+          romanization: 'sa-gwa se gae ju-se-yo.',
+          english: 'Please give me three apples. (Native Korean counting + 개 counter)',
+        },
+      ],
+    },
+    {
+      id: 'ch04-end',
+      type: 'quiz',
+      label: 'Chapter 4 Quiz — Numbers',
+      isChapterEnd: true,
+      quizItems: [
+        {
+          id: 'q-ch04-end-01',
+          type: 'multiple-choice',
+          prompt: 'Which number system do you use for telling someone your age?',
+          options: ['Sino-Korean (일, 이, 삼)', 'Native Korean (하나, 둘, 셋)', 'Either one works', 'Neither — use Arabic numerals'],
+          answer: 'Native Korean (하나, 둘, 셋)',
+          explanation: 'Age uses Native Korean. "저는 스물다섯 살이에요." (I am 25 years old.) Money and minutes use Sino-Korean.',
+        },
+        {
+          id: 'q-ch04-end-02',
+          type: 'multiple-choice',
+          prompt: 'How do you say "3" in Native Korean?',
+          options: ['삼', '셋', '세', '사'],
+          answer: '셋',
+          explanation: '셋 (set) = 3 in Native Korean. (삼 = 3 in Sino-Korean.) "SET the table for three."',
+        },
+        {
+          id: 'q-ch04-end-03',
+          type: 'fill-in-the-blank',
+          prompt: 'Write 50 in Sino-Korean:',
+          answer: '오십',
+          hint: '오 = 5, 십 = 10',
+          explanation: '오십 = 5×10 = 50.',
+        },
+        {
+          id: 'q-ch04-end-04',
+          type: 'multiple-choice',
+          prompt: '"사과 한 개" means "one apple." Why is 하나 shortened to 한 here?',
+          options: [
+            'It\'s a typo',
+            'Native Korean numbers 1-4 shorten before a counter word',
+            'This is Sino-Korean',
+            '한 means "many" in this context',
+          ],
+          answer: 'Native Korean numbers 1-4 shorten before a counter word',
+          explanation: '하나→한, 둘→두, 셋→세, 넷→네. Always shorten before counters like 개, 명, 번.',
+        },
+        {
+          id: 'q-ch04-end-05',
+          type: 'multiple-choice',
+          prompt: 'Phone numbers in Korean use which system?',
+          options: ['Native Korean', 'Sino-Korean', 'A mix of both', 'Arabic numerals only'],
+          answer: 'Sino-Korean',
+          explanation: 'Phone numbers, prices, dates, floors → Sino-Korean. Counting physical objects, age, hours → Native Korean.',
+        },
+      ],
+    },
+  ],
+}
